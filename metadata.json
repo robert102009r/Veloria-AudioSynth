@@ -1,0 +1,6 @@
+{
+  "name": "Veloria Sonifier",
+  "description": "An interactive 2D density wave simulation and stereo sonification application of the hypothetical Veloria frequency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

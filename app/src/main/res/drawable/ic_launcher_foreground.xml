@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered Soundwave bars representing the spectrum -->
+    <path
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M34,44 L34,64" />
+    <path
+        android:strokeColor="#8A2BE2"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M42,32 L42,76" />
+    <path
+        android:strokeColor="#D300FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M50,22 L50,86" />
+    <path
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M58,28 L58,80" />
+    <path
+        android:strokeColor="#8A2BE2"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M66,38 L66,70" />
+    <path
+        android:strokeColor="#D300FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M74,48 L74,60" />
+        
+    <!-- Transverse laser pink scanline representing the Veloria time slice sweep -->
+    <path
+        android:strokeColor="#FF006F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M25,54 L83,54" />
+</vector>
